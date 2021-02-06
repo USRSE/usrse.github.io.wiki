@@ -6,8 +6,8 @@ Welcome to the usrse.github.io wiki! This is a place for discussion, sharing of 
 
 ### Definitions and Roles of Research Software Engineers
   
- - [Why a Research Software Engineer Role?](community-document-why-an-rse-role.md): A community argument for research software engineers
+ - [Why a Research Software Engineer Role?](community-document-why-an-rse-role): A community argument for research software engineers
 
 ### User Guide
 
- - [How do I add a community document?](user-guide-how-do-i-add-a-community-document.md)
+ - [How do I add a community document?](how-do-i-add-a-community-document?)
