@@ -15,7 +15,7 @@ members, however we might open this up to include others as well.
 
 To edit a living document that exists, you can browse the wiki here to update it. You can generally click on the page, and then click the "Edit" button to work on, preview, and then save your work. Be sure to add a meaningful message to the change so that others can understand the contribution. 
 
-### How do I start a new document?
+### 2. How do I start a new document?
 
 If you want to add a new document, while you might add it directly to the wiki, it's recommended to get others
 involved first. You can ping others in the USRSE slack to contribute, and you might even start the document as a Google Doc for easier commenting and editing, and then move to the wiki when it's in a final first draft state. 
