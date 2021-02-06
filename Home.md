@@ -10,4 +10,4 @@ Welcome to the usrse.github.io wiki! This is a place for discussion, sharing of 
 
 ### User Guide
 
- - [How do I add a community document?](How-do-I-add-a-community-document?)
+ - [How do I add a community document?](How-do-I-add-a-community-document%3F)
