@@ -69,7 +69,7 @@ RSEs isolated in various labs / departments | Create centralized RSE group(s), e
 ## Next Steps
 Our hope is that by sharing some common challenges and potential solutions, RSEs will be able to take some of these ideas back to their own teams, follow up with the community via Slack or future conversations on how these ideas worked, and build our collective knowledge base of tools and practices for cultivating successful RSE teams.
 
-We recognize that many of these solutions, such as "Create an individual contributor track" and "Pay appropriately and give appropriate job titles" require substantial resources. They often haven't been carried out yet by groups or institutions because people lack the time, funds, or administrative support to do so. Many of these major solutions need to be supplemented by more tractable and immediately implementable actions. If you have suggestions or ideas, please share in the comments or on the US-RSE Slack!
+We recognize that many of these solutions, such as "Create an individual contributor track" and "Pay appropriately and give appropriate job titles" require substantial resources. They often haven't been carried out yet by groups or institutions because people lack the time, funds, or administrative support to do so. Many of these major solutions need to be supplemented by more tractable and immediately implementable actions. If you have suggestions or ideas, please share on the US-RSE Slack!
 
 ## Contributors
 Thank you to everyone who participated in our session and contributed to this document! 
